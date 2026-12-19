@@ -1,0 +1,9 @@
+{
+  "name": "lunrjs-compat",
+  "private": true,
+  "type": "module",
+  "description": "Runs lunr.js 2.3.9 for the gem's compatibility tests.",
+  "dependencies": {
+    "lunr": "2.3.9"
+  }
+}
